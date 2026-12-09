@@ -1,20 +1,20 @@
 {
-  "name": "protobuf_decoder",
-  "package": "protobuf-decoder",
-  "version": "1.0.0",
-  "title": "مكتبة protobuf_decoder — مكتبة protobuf_decoder للغة APL للغة APL",
-  "description": "مكتبة protobuf_decoder للغة APL. كلمات عربية للغة APL تلف حزمة protobuf_decoder.",
-  "entry": "protobuf_decoder_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "protobuf-decoder"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "protobuf_decoder"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-protobuf_decoder"
+ "name": "protobuf_decoder",
+ "package": "protobuf-decoder",
+ "version": "1.0.0",
+ "title": "مكتبة protobuf_decoder للغة APL",
+ "description": "مكتبة protobuf_decoder للغة APL. كلمات عربية للغة APL تلف حزمة protobuf_decoder.",
+ "entry": "protobuf_decoder_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "protobuf-decoder"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "protobuf_decoder"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-protobuf_decoder"
 }
