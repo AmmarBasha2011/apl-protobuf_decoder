@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة protobuf_decoder للغة APL
 
 مكتبة protobuf_decoder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `protobuf_decoder`.
